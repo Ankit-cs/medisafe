@@ -303,7 +303,7 @@ export default function LandingPage() {
             <span className="footer-build-tag">MERN BUILD · 01</span>
             <div className="landing-footer-socials">
               <a
-                href="https://github.com/yourusername"
+                href="https://github.com/Ankit-cs/medisafe"
                 target="_blank"
                 rel="noreferrer"
                 className="social-pill"
