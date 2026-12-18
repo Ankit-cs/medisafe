@@ -3,7 +3,9 @@
 > **Every dose. Right on time.**  
 > A full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) medicine reminder and schedule tracking platform built with **TanStack Router**, **TanStack Query**, **Redux Toolkit**, **1-Click Demo User Sign-In**, **Swagger/OpenAPI**, and an **Obsidian & Acid Lime** developer-grade UI.
 
-- **Live Application:** [https://medisafev1.vercel.app](https://medisafev1.vercel.app)
+- **Live Frontend:** [https://medisafev1.vercel.app](https://medisafev1.vercel.app)
+- **Live Backend API:** [https://medisafe-fbpl.onrender.com/api/health](https://medisafe-fbpl.onrender.com/api/health)
+- **Live Swagger Docs:** [https://medisafe-fbpl.onrender.com/api-docs](https://medisafe-fbpl.onrender.com/api-docs)
 - **GitHub Repository:** [https://github.com/Ankit-cs/medisafe](https://github.com/Ankit-cs/medisafe)
 
 ---
