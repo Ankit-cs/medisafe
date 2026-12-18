@@ -6,6 +6,7 @@
 - **Live Frontend:** [https://medisafev1.vercel.app](https://medisafev1.vercel.app)
 - **Live Backend API:** [https://medisafe-fbpl.onrender.com/api/health](https://medisafe-fbpl.onrender.com/api/health)
 - **Live Swagger Docs:** [https://medisafe-fbpl.onrender.com/api-docs](https://medisafe-fbpl.onrender.com/api-docs)
+- **Loom Demo Video:** [Watch Walkthrough Video (Add Your Loom Link Here)](https://www.loom.com/share/your-video-id)
 - **GitHub Repository:** [https://github.com/Ankit-cs/medisafe](https://github.com/Ankit-cs/medisafe)
 
 ---
@@ -297,7 +298,9 @@ npm run build
 
 ---
 
-## 13. Application Screenshots
+## 13. Application Screenshots & Demo Video
+
+- **Loom Walkthrough Video:** [Watch MediSafe End-to-End Demo on Loom](https://www.loom.com/share/your-video-id)
 
 Reference screenshots and Postman API verification captures are included in [screenshots/](file:///C:/frigga/URL_SHORTNER/screenshots):
 - `01-login-preview.png` / `02-register-preview.png` — Auth workflows
